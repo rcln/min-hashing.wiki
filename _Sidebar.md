@@ -1,2 +1,2 @@
-### * Cahier des charges:
-### * Planning de la première itération:
+* ### Cahier des charges:
+* ### Planning de la première itération:
