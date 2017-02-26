@@ -1,2 +1,2 @@
-1. ### Cahier des charges:
-2. ### Planning de la premiere iteration:
+### 1. Cahier des charges:
+### 2. Planning de la premiere iteration:
