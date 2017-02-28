@@ -1,9 +1,9 @@
-====Analyse de besoins====
-=====Besoins relatifs à la partie visualisation des données===== 
-=====Besoins en fouille des données=====
-====Restrictions====
-====Priorité des besoins====
-====Risques====
+=Analyse de besoins=
+===Besoins relatifs à la partie visualisation des données=== 
+===Besoins en fouille des données===
+=Restrictions=
+=Priorité des besoins=
+=Risques=
 
 
 
