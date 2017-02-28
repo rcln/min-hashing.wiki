@@ -1,1 +1,0 @@
-Details de la premiere iteration
