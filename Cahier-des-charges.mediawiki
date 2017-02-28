@@ -1,6 +1,6 @@
 ==Analyse de besoins==
-===Besoins relatifs à la visualisation des données===
-===Besoins relatifs à l'extraction des données===
+====Besoins relatifs à la visualisation des données====
+====Besoins relatifs à l'extraction des données====
 ==Restrictions==
 ==Priorité des besoins==
 ==Risques==
