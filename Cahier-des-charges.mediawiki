@@ -1,11 +1,11 @@
-===Introduction===
+==Introduction==
 DataViz  est une plateforme développée dans le cadre d’un projet permettant d’extraire les thèmes d'un large corpus d'articles tirés de la célèbre encyclopédie en ligne Wikipédia. On se basera sur l’algorithme Min-Hash développé par  [https://github.com/gibranfp Gibran Fuentes-Pineda] et [https://github.com/ivanvladimir Ivan Vladimir Meza Ruiz] du  le laboratoire [http://www.iimas.unam.mx/  IIMAS] de Mexico qui a pour rôle l’extraction automatique des thèmes.
 Notre objectif est donc de concevoir et réaliser un système dynamique destiné à générer les résultats de l’algorithme tout en assurant une visualisation cohérente de ces derniers. 
 L’objectif principal du projet est :
 
 *''Visualiser les données générées par l’algorithme de façon à mettre en évidence les interconnexions entre les différents articles, ce qui facilitera la navigation entre les thèmes.''
-===Analyse de besoins===
-=====Besoins relatifs à la visualisation des données ''' (V)'''=====
+==Analyse de besoins==
+====Besoins relatifs à la visualisation des données ''' (V)'''====
 '''V1. '''Donner la possibilité aux utilisateurs d’explorer les articles qui sont liés à un mot donné
 
 '''V2. ''' Naviguer sur trois niveau :
@@ -15,7 +15,7 @@ L’objectif principal du projet est :
 '''V3. '''Créer des liens entre les concepts de différentes langues
 '''V4. ''' Offrir une fonction de recherche
 
-=====Besoins relatifs au serveur ''' (S)'''=====
+====Besoins relatifs au serveur ''' (S)'''====
 '''S1. '''Implémenter l’algorithme Min-Hash sur le serveur 
 
 '''S2. '''Appliquer un prétraitement sur les données récupérées pour les mettre dans un  format compatible avec l'entrée de l'algorithme Min-Hash
@@ -26,7 +26,7 @@ L’objectif principal du projet est :
 
 '''S5. '''Assurer la compatibilité entre les résultats de l’algorithme MinHash et les outils technologiques utilisés pour la visualisation 
 
-=====Besoins en fouille de données ''' (D)'''=====
+====Besoins en fouille de données ''' (D)'''====
 '''D1. '''Détecter la langue
 
 '''D2. '''Gérer la cohérence entre les langues
@@ -35,7 +35,7 @@ L’objectif principal du projet est :
 
 ==Priorité des besoins==
 
-===Restrictions ''' (R)'''===
+==Restrictions ''' (R)'''==
 Notre plateforme sera confrontée à divers contraintes qui sont : 
 *L'utilisateur pourra trouver des articles uniquement dans les langues suivantes : ''français, espagnol, anglais, allemand, hébreu, portugais et italien''
 
@@ -43,7 +43,7 @@ Notre plateforme sera confrontée à divers contraintes qui sont :
 
 *Le volume de données à utiliser (environ '''60 Go''') est extrêmement grand ce qui pourrai nous poser problème quant au traitement de ces données
 
-===Risques===
+==Risques==
 
 En plus de ces contraintes, il y également certains risques à prendre en considération :
 
