@@ -5,22 +5,39 @@ L’objectif principal du projet est :
 
 *''Visualiser les données générées par l’algorithme de façon à mettre en évidence les interconnexions entre les différents articles, ce qui facilitera la navigation entre les thèmes.''
 ==Analyse de besoins==
-====Besoins relatifs à la visualisation des données====
+====Besoins relatifs à la visualisation des données '''(V)'''====
 '''V1. '''Donner la possibilité aux utilisateurs d’explorer les articles qui sont liés à un mot donné
 
 '''V2. ''' Naviguer sur trois niveau :
 *Par mot
 *Par article
 *Par thèmes (Sac de mots)
-'''V3. '''
-'''V4. '''
-'''V5. '''
-====Besoins relatifs à l'extraction des données====
-==Restrictions==
+'''V3. '''Créer des liens entre les concepts de différentes langues
+'''V4. ''' Offrir une fonction de recherche
+
+====Besoins relatifs au serveur'''(S)'''====
+'''S1. '''Implémenter l’algorithme Min-Hash sur le serveur 
+'''S2. '''Appliquer un prétraitement sur les données récupérées pour les mettre dans un  format compatible avec l'entrée de l'algorithme Min-Hash
+'''S3. '''Stocker les résultats de l’algorithme dans une base de données SQL
+'''S4. '''Gérer la mémoire afin d’optimiser l’espace mémoire alloué
+'''S5. '''Assurer la compatibilité entre les résultats de l’algorithme MinHash et les outils technologiques utilisés pour la visualisation 
+====Besoins en fouille de données'''(D)'''====
+'''D1. '''Détecter la langue
+'''D2. '''Gérer la cohérence entre les langues
+'''D3. ''' Créer un lien entre les trois niveau de navigation.
 ==Priorité des besoins==
+
+==Restrictions'''(R)'''==
+Notre plateforme sera confrontée à divers contraintes qui sont : 
+*L'utilisateur pourra trouver des articles uniquement dans les langues suivantes : ''français, espagnol, anglais, allemand, hébreu, portugais et italien''
+*L’algorithme Min-Hash a un taux de fiabilité d’environ 80%, avec une marge d’erreur qui varie entre '''15%''' et '''20%''', chose qui peut influencer l’exactitude du résultat de l’algorithme
+*Le volume de données à utiliser (environ '''60 Go''') est extrêmement grand ce qui pourrai nous poser problème quant au traitement de ces données
+
 ==Risques==
 
+En plus de ces contraintes, il y également certains risques à prendre en considération :
 
+Comme le client veut que chaque article soit lié à d’autres articles en différentes langues, ceci pose problème de la liaison entre les thèmes similaires en différentes langues
 
 
 
