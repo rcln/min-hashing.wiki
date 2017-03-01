@@ -14,8 +14,8 @@ Un cahier de charges mis à jour , contenant les nouvelles fonctionnalités à d
 
 == Tâches ==
 # Créer deux équipes :
-:##Une équipe DATA  qui va prendre en charge la partie de la fouille de données . Son objectif sera de mettre en œuvre l’algorithme MinHash, et gérer ses entrées et ses sorties et vérifier le bon déroulement de l'extraction des thèmes
-:##Une équipe VIZ  qui se chargera de la partie visualisation . Son but sera de livrer une interface graphique adaptée aux besoins des utilisateurs. 
+:: ##Une équipe DATA  qui va prendre en charge la partie de la fouille de données . Son objectif sera de mettre en œuvre l’algorithme MinHash, et gérer ses entrées et ses sorties et vérifier le bon déroulement de l'extraction des thèmes
+:: ##Une équipe VIZ  qui se chargera de la partie visualisation . Son but sera de livrer une interface graphique adaptée aux besoins des utilisateurs. 
 # Rédaction d’un nouveau cahier des charges contenant les nouveaux besoins définis par le client
 
 == Planning des réunions ==
