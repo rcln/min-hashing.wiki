@@ -7,6 +7,7 @@ L’objectif principal du projet est :
 ==Analyse de besoins==
 ====Besoins relatifs à la visualisation des données====
 '''V1. '''Donner la possibilité aux utilisateurs d’explorer les articles qui sont liés à un mot donné
+
 '''V2. ''' Naviguer sur trois niveau :
 *Par mot
 *Par article
