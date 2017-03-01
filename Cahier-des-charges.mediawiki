@@ -49,7 +49,7 @@ Notre plateforme sera confrontée à divers contraintes qui sont :
 
 En plus de ces contraintes, il y également certains risques à prendre en considération :
 
-Comme le client veut que chaque article soit lié à d’autres articles en différentes langues, ceci pose problème de la liaison entre les thèmes similaires en différentes langues
+*Comme le client veut que chaque article soit lié à d’autres articles en différentes langues, ceci pose problème de la liaison entre les thèmes similaires en différentes langues
 
 
 
