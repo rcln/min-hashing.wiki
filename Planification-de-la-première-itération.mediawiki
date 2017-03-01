@@ -1,4 +1,4 @@
-== Buts =
+== Buts ==
 # Fusionner les deux équipes initiales (ALPHA ET SALON_VIP) et faire en sorte de créer deux nouvelles équipes qui vont s'occuper chacune d'une partie fondamentale du projet : 
 * La partie visualisation
 * La partie fouille et traitement de données
