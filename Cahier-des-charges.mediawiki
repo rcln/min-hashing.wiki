@@ -1,9 +1,9 @@
 ==Introduction==
-DataViz  est une plateforme développée dans le cadre d’un projet permettant d’extraire les thèmes d'un large corpus d'articles tirés de la célèbre encyclopédie en ligne Wikipédia. On se basera sur l’algorithme Min-Hash développé par  [https://github.com/gibranfp Gibran Fuentes-Pineda] et [https://github.com/gibranfp Gibran Fuentes-Pineda] du  [http://www.iimas.unam.mx/ le laboratoire IIMAS de Mexico]  qui a pour rôle l’extraction automatique des thèmes.
+DataViz  est une plateforme développée dans le cadre d’un projet permettant d’extraire les thèmes d'un large corpus d'articles tirés de la célèbre encyclopédie en ligne Wikipédia. On se basera sur l’algorithme Min-Hash développé par  [https://github.com/gibranfp Gibran Fuentes-Pineda] et [https://github.com/gibranfp Gibran Fuentes-Pineda] du  le laboratoire [http://www.iimas.unam.mx/  IIMAS] de Mexico qui a pour rôle l’extraction automatique des thèmes.
 Notre objectif est donc de concevoir et réaliser un système dynamique destiné à générer les résultats de l’algorithme tout en assurant une visualisation cohérente de ces derniers. 
 L’objectif principal du projet est :
 
-*'''''Visualiser les données générées par l’algorithme de façon à mettre en évidence les interconnexions entre les différents articles, ce qui facilitera la navigation entre les thèmes.'''''
+*''Visualiser les données générées par l’algorithme de façon à mettre en évidence les interconnexions entre les différents articles, ce qui facilitera la navigation entre les thèmes.''
 ==Analyse de besoins==
 ====Besoins relatifs à la visualisation des données====
 ====Besoins relatifs à l'extraction des données====
