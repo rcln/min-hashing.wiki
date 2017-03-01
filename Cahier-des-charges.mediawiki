@@ -13,6 +13,7 @@ L’objectif principal du projet est :
 *Par article
 *Par thèmes (Sac de mots)
 '''V3. '''Créer des liens entre les concepts de différentes langues
+
 '''V4. ''' Offrir une fonction de recherche
 
 ====Besoins relatifs au serveur ''' (S)'''====
