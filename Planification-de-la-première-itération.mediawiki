@@ -21,4 +21,4 @@ Un cahier de charges mis à jour , contenant les nouvelles fonctionnalités à d
 == Planning des réunions ==
 *Réunions tous les jeudis avec le client à 17h
 *Réunions tous les vendredis avec l'encadrant à 9h.
-*Deux réunions hebdomadaire (l’une entre les membre d’une équipe et l’autre entre les deux équipes ) selon les disponibilités des étudiants et du planning des cours.
+*Deux réunions hebdomadaire (l’une entre les membre d’une équipe et l’autre entre les deux équipes ) selon les disponibilités des étudiants et le planning des cours.
