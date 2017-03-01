@@ -1,7 +1,7 @@
 == Buts ==
 # Fusionner les deux équipes initiales (ALPHA ET SALON_VIP) et faire en sorte de créer deux nouvelles équipes qui vont s'occuper chacune d'une partie fondamentale du projet : 
-:* La partie visualisation
-:* La partie fouille et traitement de données
+::* La partie visualisation
+::* La partie fouille et traitement de données
 # Faire un plan de travail basé sur la liste de livrables et les équipes désignées
 
 == Méthode ==
