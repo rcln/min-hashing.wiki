@@ -18,19 +18,24 @@ L’objectif principal du projet est :
 ===Besoins relatifs au serveur'''(S)'''===
 '''S1. '''Implémenter l’algorithme Min-Hash sur le serveur 
 '''S2. '''Appliquer un prétraitement sur les données récupérées pour les mettre dans un  format compatible avec l'entrée de l'algorithme Min-Hash
+
 '''S3. '''Stocker les résultats de l’algorithme dans une base de données SQL
 '''S4. '''Gérer la mémoire afin d’optimiser l’espace mémoire alloué
 '''S5. '''Assurer la compatibilité entre les résultats de l’algorithme MinHash et les outils technologiques utilisés pour la visualisation 
+
 ===Besoins en fouille de données'''(D)'''===
 '''D1. '''Détecter la langue
 '''D2. '''Gérer la cohérence entre les langues
 '''D3. ''' Créer un lien entre les trois niveau de navigation.
+
 ==Priorité des besoins==
 
 ==Restrictions'''(R)'''==
 Notre plateforme sera confrontée à divers contraintes qui sont : 
 *L'utilisateur pourra trouver des articles uniquement dans les langues suivantes : ''français, espagnol, anglais, allemand, hébreu, portugais et italien''
+
 *L’algorithme Min-Hash a un taux de fiabilité d’environ 80%, avec une marge d’erreur qui varie entre '''15%''' et '''20%''', chose qui peut influencer l’exactitude du résultat de l’algorithme
+
 *Le volume de données à utiliser (environ '''60 Go''') est extrêmement grand ce qui pourrai nous poser problème quant au traitement de ces données
 
 ==Risques==
