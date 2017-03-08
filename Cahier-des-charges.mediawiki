@@ -9,7 +9,6 @@ L’objectif principal du projet est :
 '''V1. '''Donner la possibilité aux utilisateurs d’explorer les articles qui sont liés à un mot donné
 
 '''V2. ''' Naviguer sur trois niveau :
-*Par mot
 *Par article
 *Par thèmes (Sac de mots)
 
