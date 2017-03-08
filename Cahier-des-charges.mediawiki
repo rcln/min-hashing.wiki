@@ -24,8 +24,6 @@ L’objectif principal du projet est :
 
 '''S3. '''Stocker les résultats de l’algorithme dans une base de données SQL
 
-'''S4. '''Gérer la mémoire afin d’optimiser l’espace mémoire alloué
-
 '''S5. '''Assurer la compatibilité entre les résultats de l’algorithme MinHash et les outils technologiques utilisés pour la visualisation 
 
 ===Besoins en fouille de données ''' (D)'''===
