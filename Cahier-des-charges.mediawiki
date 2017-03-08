@@ -9,6 +9,7 @@ L’objectif principal du projet est :
 '''V1. '''Donner la possibilité aux utilisateurs d’explorer les articles qui sont liés à un mot donné
 
 '''V2. ''' Naviguer sur trois niveau :
+*par liste 
 *Par article
 *Par thèmes (Sac de mots)
 
@@ -21,7 +22,7 @@ L’objectif principal du projet est :
 
 '''S2. '''Appliquer un prétraitement sur les données récupérées pour les mettre dans un  format compatible avec l'entrée de l'algorithme Min-Hash
 
-'''S3. '''Stocker les résultats de l’algorithme dans une base de données SQL
+'''S3. '''Stocker les résultats de l’algorithme dans une base de données.
 
 '''S4. '''Assurer la compatibilité entre les résultats de l’algorithme MinHash et les outils technologiques utilisés pour la visualisation 
 
