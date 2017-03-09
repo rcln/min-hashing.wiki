@@ -34,9 +34,9 @@ L’objectif principal du projet est :
 '''D3. ''' Créer un lien entre les trois niveau de navigation.
 
 ==Priorité des besoins==
-Haute priorité: v1, v3, s1, s2, s3, s4, d1, d2,d3 
+Haute priorité: v1, v3, s1, s2, s3, s4, d1, d2,d3. 
 
-Basse priorité: v2, v4, 
+Basse priorité: v2, v4. 
 
 ==Restrictions ''' (R)'''==
 Notre plateforme sera confrontée à divers contraintes qui sont : 
