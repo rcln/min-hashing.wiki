@@ -42,7 +42,7 @@ Basse priorité: v2, v4.
 Notre plateforme sera confrontée à divers contraintes qui sont : 
 *L'utilisateur pourra trouver des articles uniquement dans les langues suivantes : ''français, espagnol, anglais, allemand, hébreu, portugais et italien''
 
-*L’algorithme Min-Hash a un taux de fiabilité d’environ 80%, avec une marge d’erreur qui varie entre '''15%''' et '''20%''', chose qui peut influencer l’exactitude du résultat de l’algorithme
+*L’algorithme Min-Hash a une certaine marge d’erreur, chose qui peut influencer l’exactitude du résultat de l’algorithme
 
 *Le volume de données à utiliser (environ '''60 Go''') est extrêmement grand ce qui pourrai nous poser problème quant au traitement de ces données
 
